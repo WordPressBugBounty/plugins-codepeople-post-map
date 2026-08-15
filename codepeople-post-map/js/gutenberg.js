@@ -85,9 +85,12 @@ jQuery(function(){
 		const isSavingPost = wp.data.select('core/editor').isSavingPost();
 		if (isSavingPost) return;
 		wp.data.dispatch('core/editor').savePost({ waitForResponse: false }).then(()=>{
-			jQuery('.cpm-iframe-container iframe').each(function(){
-				this.contentWindow.location.reload();
-			});
+			let _reload = function(evt, e) {
+				// e.contentWindow.location.reload();
+				e.contentWindow.postMessage({ type: 'cpm:reload' }, '*');
+			};
+			jQuery('.cpm-iframe-container iframe').each(_reload);
+			jQuery('[name="editor-canvas"]').contents().find('.cpm-iframe-container iframe').each(_reload);
 		});
 	};
 

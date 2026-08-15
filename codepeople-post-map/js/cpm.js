@@ -431,3 +431,9 @@ window.addEventListener("load", function(event){
     document.addEventListener('borlabs-cookie-consent-saved', function(){CodePeoplePostMapRun();});
 
 });
+
+window.addEventListener('message', (e) => {
+    if (e.data && e.data.type === 'cpm:reload') {
+		window.location.reload();
+    }
+});
