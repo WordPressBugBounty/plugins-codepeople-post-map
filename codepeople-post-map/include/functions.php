@@ -109,6 +109,17 @@ class CPM {
 		return wp_kses_post( $v );
 	} // End sanitize_description
 
+	function sanitize_api_key( $v )
+	{
+		if ( ! is_string( $v ) ) return '';
+		$v = trim( $v );
+		if ( '' === $v ) return '';
+		// Google Maps API keys contain only letters, digits, dashes and underscores.
+		// Removing every other character guarantees the value can never carry
+		// markup into the admin JavaScript.
+		return preg_replace( '/[^A-Za-z0-9_\-]/', '', $v );
+    } // End sanitize_api_key
+
 	//---------- CREATE MAP ----------
 
 	/**
@@ -937,7 +948,7 @@ class CPM {
 		$api_key = $this->get_configuration_option( 'api_key' );
 		if( !empty( $api_key ) )
 		{
-			$cpm_global[ 'api_key' ] = trim($api_key);
+			$cpm_global[ 'api_key' ] = $this->sanitize_api_key( $api_key );
 		}
 		wp_localize_script('admin_cpm_script', 'cpm_global', $cpm_global);
 	} // End load_admin_resources
@@ -992,34 +1003,37 @@ class CPM {
 		echo '<style>.cpm-map img{ max-width: none !important;box-shadow:none !important;}</style>';
 	} // End load_header_resources
 
+	function help_page(){
+		echo("Redirecting to documentation...<script type='text/javascript'>document.location='http://wordpress.dwbooster.com/content-tools/codepeople-post-map?acode=18517';</script>");
+		exit;
+	}
+
+	function question_page(){
+		echo("Redirecting to documentation...<script type='text/javascript'>document.location='https://wordpress.org/support/plugin/codepeople-post-map/#new-post';</script>");
+		exit;
+	}
+
+	function upgrade_page(){
+		echo("Redirecting to upgrade page...<script type='text/javascript'>document.location='http://wordpress.dwbooster.com/content-tools/codepeople-post-map?acode=18517#download';</script>");
+		exit;
+	}
+
 	/**
 	 * Print the settings page for entering the general setting's data of maps
 	 */
 	function settings_page(){
-		if (isset($_GET["page"]))
-        {
-			if( $_GET["page"] == 'google_maps_cp_upgrade' )
-			{
-				echo("Redirecting to upgrade page...<script type='text/javascript'>document.location='http://wordpress.dwbooster.com/content-tools/codepeople-post-map?acode=18517#download';</script>");
-				exit;
-			}
-			elseif( $_GET["page"] == 'google_maps_cp_help')
-			{
-				echo("Redirecting to documentation...<script type='text/javascript'>document.location='http://wordpress.dwbooster.com/content-tools/codepeople-post-map?acode=18517';</script>");
-				exit;
-			}
-			elseif( $_GET["page"] == 'google_maps_cp_question')
-			{
-				echo("Redirecting to documentation...<script type='text/javascript'>document.location='https://wordpress.org/support/plugin/codepeople-post-map/#new-post';</script>");
-				exit;
-			}
-
-        }
+		if ( ! current_user_can( 'manage_options' ) ){
+			wp_die( esc_html__( 'You do not have sufficient permissions to access this page.', 'codepeople-post-map'), 403 );
+		}
 
 		// Check if post exists and save the configuraton options
-		if (isset($_POST['cpm_map_noncename']) && wp_verify_nonce($_POST['cpm_map_noncename'],__FILE__)){
+		if (
+			isset( $_POST['cpm_map_noncename'] ) &&
+			wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['cpm_map_noncename'] ) ), __FILE__ )
+		){
 			$options = $_POST['cpm_map'];
 			$options = $this->array_map_recursive('sanitize_text_field', $options);
+			$options['api_key'] = $this->sanitize_api_key( isset($options['api_key']) ? $options['api_key'] : '' );
 			$options['drag_map'] = ( isset( $options[ 'drag_map' ] ) ) ? true : false;
             $options['windowhtml'] = $this->get_configuration_option('windowhtml');
 			update_option('cpm_config', $options);
@@ -1525,7 +1539,7 @@ class CPM {
 			$output  .= 'var cpm_language = {"lng":' . wp_json_encode( $default_language ) . '};';
 
 		$api_key = $this->get_configuration_option( 'api_key' );
-		$output .= 'var cpm_api_key = ' . wp_json_encode( (!empty( $api_key )) ? trim($api_key) : '' ) . ";\n";
+		$output .= 'var cpm_api_key = ' . wp_json_encode( (!empty( $api_key )) ? $this->sanitize_api_key( $api_key ) : '' ) . ";\n";
 
 		$output .= "var cpm_global = cpm_global || {};\n";
 		$output .= "cpm_global[" . $map_id_json . "] = {}; \n";

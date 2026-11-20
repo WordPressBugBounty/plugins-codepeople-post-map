@@ -12,7 +12,17 @@
 		typeof cpm_global != 'undefined' &&
 		typeof cpm_global['api_key'] != 'undefined' &&
 		cpm_global['api_key'] != ''
-	) _api_key = 'key='+cpm_global['api_key']+'&';
+	) _api_key = 'key='+encodeURIComponent(cpm_global['api_key'])+'&';
+
+	function cpm_load_maps_api( callback, language ){
+		var script = document.createElement('script');
+		var url = (( typeof window.location.protocol != 'undefined' ) ? window.location.protocol : 'http:')+
+				'//maps.google.com/maps/api/js?loading=async&'+_api_key+'callback='+encodeURIComponent(callback)+
+				((language) ? '&language='+encodeURIComponent(language) : '')+'&libraries=marker';
+		script.type = 'text/javascript';
+		script.src = url;
+		document.body.appendChild(script);
+    }
 
 	if(!('gm_authFailure' in window))
 	{
@@ -121,7 +131,7 @@
 		if(typeof google != 'undefined' && google.maps){
 			cpm_get_latlng();
 		}else{
-			$('<script type="text/javascript" src="'+(( typeof window.location.protocol != 'undefined' ) ? window.location.protocol : 'http:' )+'//maps.google.com/maps/api/js?loading=async&'+_api_key+'callback=cpm_get_latlng'+((language) ? '&language='+language: '')+'&libraries=marker"></script>').appendTo('body');
+			cpm_load_maps_api('cpm_get_latlng', language);
 		}
 	};
 
@@ -245,7 +255,7 @@
             }
             else
             {
-                $('<script type="text/javascript" src="'+(( typeof window.location.protocol != 'undefined' ) ? window.location.protocol : 'http:' )+'//maps.google.com/maps/api/js?loading=async&'+_api_key+'callback=cpm_set_map_flag&libraries=marker"></script>').appendTo('body');
+				cpm_load_maps_api('cpm_set_map_flag', '');
             }
 		}
 
