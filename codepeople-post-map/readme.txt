@@ -3,8 +3,8 @@ Contributors: codepeople
 Donate link: http://wordpress.dwbooster.com/content-tools/codepeople-post-map
 Tags:google maps,maps,marker,places,routes
 Requires at least: 3.0.5
-Tested up to: 7.1
-Stable tag: 1.3.1
+Tested up to: 7.2
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,7 +60,7 @@ CodePeople Post Map lets you geotag posts and seamlessly integrate your blog wit
 
 [https://demos.dwbooster.com/cp-google-maps/](https://demos.dwbooster.com/cp-google-maps/ "Click to access the Public Page")
 
-== Shorcode Attributes and Plugin Settings ==
+= Shortcode Attributes and Plugin Settings =
 
 Note 1: To display all points that belong to a specific category in the same Google Map, it is required to insert the following shortcode `[codepeople-post-map cat="3"]`. The number 3 represent the category ID, replace this number by the corresponding category's ID. To insert the code directly in a template, the snippet of code would be:
 
@@ -248,7 +248,7 @@ If you want more information about this plugin or another one don't doubt to vis
 2.	Upload the entire codepeople-post-map/ directory to the /wp-content/plugins/ directory
 3.	Activate the plugin through the Plugins menu in WordPress
 
-== Interface ==
+= Interface =
 
 **Google Maps** offers several setting options and is highly flexible. Options can be set up in the Settings page (and will become the **default setup** for all maps added to posts in the future), or may be **specific to each post** to be associated with the Google maps (in this case the values are entered in the editing screen of the post in question.)
 
@@ -585,6 +585,10 @@ Now the most important part create the shape's area. To create the shape's area 
 11. Export/Import section (only available in the Developer version of the plugin)
 
 == Changelog ==
+
+= 1.3.2 =
+
+* Implements the new Google Maps APIs.
 
 = 1.3.1 =
 

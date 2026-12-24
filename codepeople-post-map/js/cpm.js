@@ -127,8 +127,7 @@ function CodePeoplePostMapPublic()
 							zoom: me.data.zoom,
 							center: ( typeof me.data.center != 'undefined' && me.data.center != null ) ? me.data.center : m[c].latlng,
 							mapTypeId: google.maps.MapTypeId[me.data.type],
-							gestureHandling: ((me.data.mousewheel) ? 'cooperative' : 'none'),
-							draggable: me.data.drag_map,
+							gestureHandling: (me.data.drag_map && me.data.mousewheel) ? 'cooperative' : 'none',
 
 							// Show / Hide controls
 							scaleControl: me.data.scalecontrol,
@@ -153,7 +152,7 @@ function CodePeoplePostMapPublic()
 					if( me.data.show_default ){
 						google.maps.event.addListenerOnce(map, 'idle', function(){
 							setTimeout(function(){
-								if( me.markers.length ) google.maps.event.trigger( ( ( default_point < 0 ) ? me.markers[ 0 ] : me.markers[ default_point ] ), 'click' );
+								if( me.markers.length ) $( ( ( default_point < 0 ) ? me.markers[ 0 ] : me.markers[ default_point ] ) ).trigger('gmp-click');
 							}, 1000);
 						});
 					}
@@ -179,14 +178,14 @@ function CodePeoplePostMapPublic()
 														  position: m[i].latlng,
 														  map: map,
 														  content: icon_img,
-														  title:title
+														  title:title, gmpClickable: true
 														 });
 
 							marker.id = i;
 							me.markers.push(marker);
-							google.maps.event.addListener(marker, 'click', function(){ me.open_infowindow(this); });
-							google.maps.event.addListener(marker, 'mouseover', function(){ me.set_highlight(this); });
-							google.maps.event.addListener(marker, 'mouseout', function(){ me.unset_highlight(this); });
+							$(marker).on('gmp-click', function(){ me.open_infowindow(this); });
+							$(marker).on('mouseover', function(){ me.set_highlight(this); });
+							$(marker).on('mouseout', function(){ me.unset_highlight(this); });
 						}
 					}
 					me._unique( me.markers );
@@ -202,7 +201,7 @@ function CodePeoplePostMapPublic()
 						{
 							if( default_point != -1 )
 							{
-								map.setCenter( me.markers[ default_point ].getPosition() );
+								map.setCenter( me.markers[ default_point ].position );
 							}
 							else
 							{

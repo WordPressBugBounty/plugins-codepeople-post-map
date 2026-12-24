@@ -823,9 +823,9 @@ class CPM {
 											</td>
 										</tr>
 										<tr valign="top">
-											<th scope="row" style="text-align:right;"><p class="submit"><input type="button" name="cpm_point_verify" id="cpm_point_verify" value="<?php esc_attr_e(__('Verify', 'codepeople-post-map')); ?>" onclick="cpm_checking_point(this);" /></p></th>
+											<th scope="row" style="text-align:right;"><p class="submit"><input type="button" name="cpm_point_verify" id="cpm_point_verify" value="<?php esc_attr_e('Verify', 'codepeople-post-map'); ?>" onclick="cpm_checking_point(this);" class="button-secondary" /></p></th>
 											<td>
-												<label for="cpm_point_verify"><?php _e('Verify this latitude and longitude using Geocoding. This could overwrite the point address.', 'codepeople-post-map');?><span style="color:#FF0000">(<?php _e('Required: Press the button "verify" after complete the address.', 'codepeople-post-map'); ?>)</span></label>
+												<label for="cpm_point_verify"><?php esc_html_e('Verify this latitude and longitude using Geocoding. This could overwrite the point address.', 'codepeople-post-map');?><span style="color:#FF0000">(<?php esc_html_e('Required: Press the button "verify" after complete the address.', 'codepeople-post-map'); ?>)</span></label>
 											</td>
 										</tr>
 									</table>
@@ -976,6 +976,7 @@ class CPM {
 	 */
 	function load_resources() {
         global $cpm_resources_loaded;
+		$output = '';
         if( !is_admin() && empty( $cpm_resources_loaded ) )
         {
             $cpm_resources_loaded = true;
@@ -990,13 +991,14 @@ class CPM {
 			{
 				if( !wp_script_is( 'jquery' ) )
 				{
-					print "<script src='".(is_ssl() ? "https" : "http")."://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js'></script>";
+					$output .= "<script src='".(is_ssl() ? "https" : "http")."://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js'></script>";
 				}
 
-				print "<link rel='stylesheet' id='cpm_style-css'  href='".CPM_PLUGIN_URL.'/styles/cpm-styles.css'."' type='text/css' media='all' />";
-				print "<script src='".CPM_PLUGIN_URL.'/js/cpm.js'."'></script>";
+				$output .= "<link rel='stylesheet' id='cpm_style-css'  href='".CPM_PLUGIN_URL.'/styles/cpm-styles.css'."' type='text/css' media='all' />";
+				$output .= "<script src='".CPM_PLUGIN_URL.'/js/cpm.js'."'></script>";
 			}
         }
+		return $output;
 	} // End load_resources
 
 	function load_header_resources(){
@@ -1182,7 +1184,7 @@ class CPM {
 
         $point = get_post_meta($post_id, 'cpm_point', TRUE);
 		if(!empty($point)){
-			if(is_string($point) && preg_match('/^a:\d+:\{/', $point))
+			if(is_string($point) && is_serialized($point))
 			{
 				$tmp_point = @unserialize($point, array('allowed_classes' => false));
 				$point = ( is_array($tmp_point) ) ? $tmp_point : array( 'address' => $point );
@@ -1271,7 +1273,8 @@ class CPM {
 		global $post, $id, $cpm_objs, $cpm_in_loop;
 
         // Load the plugin resources
-        $this->load_resources();
+        $output = '';
+        $output_resources = $this->load_resources();
 
         $cpm_obj = new CPM;
         $cpm_objs[] = $cpm_obj;
@@ -1378,7 +1381,7 @@ class CPM {
             $cpm_obj->multiple = true;
         }
 
-        $output  = $cpm_obj->_set_map_tag($cpm_map);
+        $output .= $cpm_obj->_set_map_tag($cpm_map);
 		$output .= $cpm_obj->_set_map_config($cpm_map);
 
         $output .= "<noscript>
@@ -1389,10 +1392,10 @@ class CPM {
         if( !empty( $atts['print'] ) ){
             print $output;
             $cpm_obj->print_points();
-            return '';
+			return $output_resources;
         }
 
-        return $output;
+        return $output_resources . $output;
     } // End replace_shortcode
 
 	function preview()

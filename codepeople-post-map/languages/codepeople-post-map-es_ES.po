@@ -1,15 +1,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: codepeople-post-map\n"
-"POT-Creation-Date: 2025-03-21 02:54+0100\n"
-"PO-Revision-Date: 2025-03-21 02:54+0100\n"
+"POT-Creation-Date: 2026-12-24 03:09+0100\n"
+"PO-Revision-Date: 2026-12-24 03:09+0100\n"
 "Last-Translator: CodePeople\n"
 "Language-Team: CodePeople\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-KeywordsList: __;gettext;gettext_noop;_e\n"
 "X-Poedit-Basepath: .\n"
 "X-Poedit-SourceCharset: UTF-8\n"
@@ -235,396 +235,379 @@ msgstr "Chino (simplificado )"
 msgid "CHINESE (TRADITIONAL)"
 msgstr "Chino (tradicional )"
 
-#: ../include/functions.php:280
+#: ../include/functions.php:312
 msgid "Select the marker by clicking on the images"
 msgstr "Seleccione el marcador haciendo clic en las imágenes"
 
-#: ../include/functions.php:291
+#: ../include/functions.php:323
 msgid "Powered by"
 msgstr "Impulsado por"
 
-#: ../include/functions.php:312
+#: ../include/functions.php:344
 msgid "Maps Configuration"
 msgstr "Configuración del Mapa"
 
-#: ../include/functions.php:314 ../include/functions.php:725
+#: ../include/functions.php:346 ../include/functions.php:757
 msgid ""
-"For any issues with the map, go to our <a href=\"http://wordpress.dwbooster."
-"com/contact-us\" target=\"_blank\">contact page</a> and leave us a message."
+"For any issues with the map, go to our <a href=\"http://"
+"wordpress.dwbooster.com/contact-us\" target=\"_blank\">contact page</a> and "
+"leave us a message."
 msgstr ""
 "Para cualquier problema con el mapa, vaya a nuestro <a href=\"http://"
 "wordpress.dwbooster.com/contact - us\" contacto target=\"_blank\"> página </"
 "a> y nos deja un mensaje."
 
-#: ../include/functions.php:315
-#, fuzzy
-#| msgid ""
-#| "If you want test the premium version of CP Google Maps go to the "
-#| "following links:<br/> <a href=\"http://demos.net-factor.com/cp-google-"
-#| "maps/wp-login.php\" target=\"_blank\">Administration area: Click to "
-#| "access the administration area demo</a><br/> <a href=\"http://demos.net-"
-#| "factor.com/cp-google-maps/\" target=\"_blank\">Public page: Click to "
-#| "access the CP Google Maps</a>"
+#: ../include/functions.php:347
 msgid ""
-"To test the premium version of CP Google Maps, please, go to the following "
-"links:<br/> <a href=\"https://demos.dwbooster.com/cp-google-maps/wp-login."
-"php\" target=\"_blank\">Administration area: Click to access the "
-"administration area demo</a><br/> <a href=\"https://demos.dwbooster.com/cp-"
-"google-maps/\" target=\"_blank\">Public page: Click to access the CP Google "
-"Maps</a>"
+"To test the premium version of CodePeople Post Map for Google Maps, please, "
+"go to the following links:<br/> <a href=\"https://demos.dwbooster.com/cp-"
+"google-maps/wp-login.php\" target=\"_blank\">Administration area: Click to "
+"access the administration area demo</a><br/> <a href=\"https://"
+"demos.dwbooster.com/cp-google-maps/\" target=\"_blank\">Public page: Click "
+"to access the CodePeople Post Map for Google Maps</a>"
 msgstr ""
-"Si quieres probar la versión premium de CP Google Maps Ir a los siguientes "
-"enlaces : <br /> <a href = \" http://demos.net-factor.com/cp-google-maps/wp-"
-"login.php\">Área de administración</a><br /><a href=\"http://demos.net-"
-"factor.com/cp-google-maps/\">Página pública</a>"
+"Para probar la versión premium de CodePeople Post Map for Google Maps, use "
+"estos enlaces:<br/> <a href=\"https://demos.dwbooster.com/cp-google-maps/wp-"
+"login.php\" target=\"_blank\">Acceder al área de administración de la demo</"
+"a><br/> <a href=\"https://demos.dwbooster.com/cp-google-maps/\" "
+"target=\"_blank\">Abrir la página pública de la demo de CodePeople Post Map "
+"for Google Maps</a>"
 
-#: ../include/functions.php:322
+#: ../include/functions.php:354
 msgid "Video Tutorial"
-msgstr ""
+msgstr "Videotutorial"
 
-#: ../include/functions.php:346
+#: ../include/functions.php:378
 msgid "I have an API key:"
-msgstr ""
+msgstr "Tengo una clave de API:"
 
-#: ../include/functions.php:348
+#: ../include/functions.php:380
 msgid "Enter your API Key"
-msgstr ""
+msgstr "Introduzca su clave de API"
 
-#: ../include/functions.php:351
+#: ../include/functions.php:383
 msgid "Please, visit the following link to get the API Key for your website:"
 msgstr ""
+"Visite el siguiente enlace para obtener la clave de API de su sitio web:"
 
-#: ../include/functions.php:355
+#: ../include/functions.php:387
 msgid "With the Google project, activate at least the following APIs"
-msgstr ""
+msgstr "Active al menos las siguientes API en su proyecto de Google Cloud"
 
-#: ../include/functions.php:358
+#: ../include/functions.php:390
 msgid ""
 "Required if the <i>\"Display a search box for places\"</i> option is enabled"
 msgstr ""
+"Obligatoria si se activa la opción <i>«Mostrar un cuadro de búsqueda de "
+"lugares»</i>"
 
-#: ../include/functions.php:359
+#: ../include/functions.php:391
 msgid "Required if the <i>\"Display route\"</i> option is enabled"
-msgstr ""
+msgstr "Obligatoria si se activa la opción <i>«Dibujar ruta»</i>"
 
-#: ../include/functions.php:370
+#: ../include/functions.php:402
 msgid "Use particular settings for this map:"
 msgstr "Usar ajustes particulares para este mapa :"
 
-#: ../include/functions.php:389
+#: ../include/functions.php:421
 msgid "Map zoom:"
 msgstr "Zoom :"
 
-#: ../include/functions.php:395
+#: ../include/functions.php:427
 msgid "Dynamic zoom:"
 msgstr "Zoom dinámico:"
 
-#: ../include/functions.php:397
+#: ../include/functions.php:429
 msgid "Allows to adjust the zoom dynamically to display all points on map"
 msgstr ""
 "Permite ajustar el zoom de forma dinámica para mostrar todos los puntos en "
 "el mapa"
 
-#: ../include/functions.php:401
+#: ../include/functions.php:433
 msgid "Map width:"
 msgstr "Ancho del mapa:"
 
-#: ../include/functions.php:413
+#: ../include/functions.php:445
 msgid "Map height:"
 msgstr "Altura del mapa :"
 
-#: ../include/functions.php:419
+#: ../include/functions.php:451
 msgid "Map margin:"
 msgstr "Margen del mapa :"
 
-#: ../include/functions.php:425
+#: ../include/functions.php:457
 msgid "Map align:"
 msgstr "Alinear el mapa:"
 
-#: ../include/functions.php:428
+#: ../include/functions.php:460
 msgid "left"
 msgstr "izquierda"
 
-#: ../include/functions.php:429
+#: ../include/functions.php:461
 msgid "center"
 msgstr "centro"
 
-#: ../include/functions.php:430
+#: ../include/functions.php:462
 msgid "right"
 msgstr "derecho"
 
-#: ../include/functions.php:435
+#: ../include/functions.php:467
 msgid "Map type:"
 msgstr "Tipo de mapa :"
 
-#: ../include/functions.php:438
+#: ../include/functions.php:470
 msgid "ROADMAP - Displays a normal street map"
 msgstr "HOJA DE RUTA - Muestra un mapa normal de la calle"
 
-#: ../include/functions.php:439
+#: ../include/functions.php:471
 msgid "SATELLITE - Displays satellite images"
 msgstr "SATÉLITE - muestra imágenes de satélite"
 
-#: ../include/functions.php:440
+#: ../include/functions.php:472
 msgid ""
 "TERRAIN - Displays maps with physical features such as terrain and vegetation"
 msgstr ""
 "TERRENO - Muestra los mapas con las características físicas, tales como el "
 "terreno y la vegetación"
 
-#: ../include/functions.php:441
+#: ../include/functions.php:473
 msgid ""
 "HYBRID - Displays a transparent layer of major streets on satellite images"
 msgstr ""
 "HYBRID - Muestra una capa transparente de las principales calles en imágenes "
 "de satélite"
 
-#: ../include/functions.php:446
+#: ../include/functions.php:478
 msgid "Map language:"
 msgstr "Idioma del mapa:"
 
-#: ../include/functions.php:450
+#: ../include/functions.php:482
 msgid "Allow drag the map:"
 msgstr "Permitir desplazar los mapas :"
 
-#: ../include/functions.php:456
+#: ../include/functions.php:488
 msgid "Display map in post/page:"
 msgstr "Visualizar mapa en post / página:"
 
-#: ../include/functions.php:459
+#: ../include/functions.php:491
 msgid "as icon"
 msgstr "como icono"
 
-#: ../include/functions.php:460
+#: ../include/functions.php:492
 msgid "as full map"
 msgstr "mapa como completo"
 
-#: ../include/functions.php:466
+#: ../include/functions.php:498
 msgid "Show info bubbles:"
 msgstr "Mostrar información de burbujas :"
 
-#: ../include/functions.php:468
+#: ../include/functions.php:500
 msgid "Display the bubbles associated to the points"
 msgstr "Mostrar las burbujas asociadas a los puntos"
 
-#: ../include/functions.php:473
+#: ../include/functions.php:505
 msgid "Display a bubble by default:"
 msgstr "Mostrar una burbuja por defecto:"
 
-#: ../include/functions.php:475
+#: ../include/functions.php:507
 msgid "Display a bubble opened by default"
 msgstr "Mostrar una burbuja abierta por defecto"
 
-#: ../include/functions.php:484
-#, fuzzy
-#| msgid "Display a link to Google Maps:"
+#: ../include/functions.php:516
 msgid "Display as marker tooltip:"
-msgstr "Mostrar un enlace a Google Maps :"
+msgstr "Mostrar como texto emergente del marcador:"
 
-#: ../include/functions.php:486
-#, fuzzy
-#| msgid "Location name:"
+#: ../include/functions.php:518
 msgid "Point location name"
-msgstr "Nombre de la ubicación :"
+msgstr "Nombre del lugar"
 
-#: ../include/functions.php:487
+#: ../include/functions.php:519
 msgid "Point address"
-msgstr ""
+msgstr "Dirección del punto"
 
-#: ../include/functions.php:488
+#: ../include/functions.php:520
 msgid "None"
-msgstr ""
+msgstr "Ninguno"
 
-#: ../include/functions.php:493
-#, fuzzy
-#| msgid "Display a bubble by default:"
+#: ../include/functions.php:525
 msgid "Display Featured Image by default:"
-msgstr "Mostrar una burbuja por defecto:"
+msgstr "Mostrar la imagen destacada por defecto:"
 
-#: ../include/functions.php:495
+#: ../include/functions.php:527
 msgid ""
 "Displays the Featured Image in posts and pages in the infowindows, if the "
 "points don't have associated an image"
 msgstr ""
+"Muestra la imagen destacada de la entrada o página en la ventana de "
+"información cuando el punto no tiene una imagen asociada"
 
-#: ../include/functions.php:500
+#: ../include/functions.php:532
 msgid "Display the get directions link:"
 msgstr "Mostrar el enlace CÓMO LLEGAR :"
 
-#: ../include/functions.php:502
+#: ../include/functions.php:534
 msgid "Display a link at  bottom of infowindow to get directions"
 msgstr ""
 "Mostar un enlace al final de la ventana de información para obtener la "
 "dirección"
 
-#: ../include/functions.php:503 ../include/functions.php:511
-#: ../include/functions.php:519 ../include/functions.php:527
 #: ../include/functions.php:535 ../include/functions.php:543
-#: ../include/functions.php:551 ../include/functions.php:561
-#: ../include/functions.php:828 ../include/functions.php:863
-#, fuzzy
-#| msgid ""
-#| "Multiple points in the same Post/Page are available only in the <a "
-#| "href=\"http://wordpress.dwbooster.com/content-tools/codepeople-post-"
-#| "map#download\" target=\"_blank\">advanced version</a>."
+#: ../include/functions.php:551 ../include/functions.php:559
+#: ../include/functions.php:567 ../include/functions.php:575
+#: ../include/functions.php:583 ../include/functions.php:593
+#: ../include/functions.php:860 ../include/functions.php:895
 msgid ""
 "The feature is available only for the commercial version of plugin. <a "
 "href=\"http://wordpress.dwbooster.com/content-tools/codepeople-post-"
 "map#download\">Click Here</a>"
 msgstr ""
-"Para obtener más información, visite la página del plugin <a href=\"http://"
-"wordpress.dwbooster.com/content - tools/codepeople post - map\" "
-"target=\"_blank\"> CodePeople Post Ubicación </a>"
+"Esta función solo está disponible en la versión comercial del plugin. <a "
+"href=\"http://wordpress.dwbooster.com/content-tools/codepeople-post-"
+"map#download\">Haga clic aquí</a>"
 
-#: ../include/functions.php:508
+#: ../include/functions.php:540
 msgid "Display a link to Google Maps:"
 msgstr "Mostrar un enlace a Google Maps :"
 
-#: ../include/functions.php:510
+#: ../include/functions.php:542
 msgid "Display a link at  bottom of infowindow to display on Google Maps"
 msgstr ""
 "Mostar un enlace al final de la ventana de información para mostrar en "
 "Google Maps"
 
-#: ../include/functions.php:516
+#: ../include/functions.php:548
 msgid "Display a link to street view:"
 msgstr "Mostrar un enlace a la vista de la calle:"
 
-#: ../include/functions.php:518
+#: ../include/functions.php:550
 msgid ""
 "Display a link at bottom of infowindow to load the corresponding street view"
 msgstr ""
 "Mostar un enlace al final de la ventana de información para cargar en el "
 "Street View"
 
-#: ../include/functions.php:524
+#: ../include/functions.php:556
 msgid "Display a bundle of points in the same area, like a cluster:"
 msgstr ""
 "Mostrar un conjunto de puntos en la misma zona , al igual que un clúster:"
 
-#: ../include/functions.php:526
+#: ../include/functions.php:558
 msgid "Displays the number of points in the cluster"
 msgstr "Mostrar un conjunto de puntos en la misma zona ,en forma de clúster"
 
-#: ../include/functions.php:532
+#: ../include/functions.php:564
 msgid "Display the user's location:"
 msgstr "Muestra la ubicación del usuario :"
 
-#: ../include/functions.php:534
+#: ../include/functions.php:566
 msgid "Display an icon with the user's location on map"
 msgstr "Muestra un icono con la ubicación del usuario"
 
-#: ../include/functions.php:540
-#, fuzzy
-#| msgid "Display the user's location:"
+#: ../include/functions.php:572
 msgid "Refresh the user's location every:"
-msgstr "Muestra la ubicación del usuario :"
+msgstr "Actualizar la ubicación del usuario cada:"
 
-#: ../include/functions.php:542
+#: ../include/functions.php:574
 msgid "milliseconds"
-msgstr ""
+msgstr "milisegundos"
 
-#: ../include/functions.php:548
+#: ../include/functions.php:580
 msgid "Title of user's location:"
 msgstr "Título de la ubicación del usuario :"
 
-#: ../include/functions.php:550
+#: ../include/functions.php:582
 msgid "Title of user's location"
 msgstr "Título de la ubicación del usuario"
 
-#: ../include/functions.php:558
+#: ../include/functions.php:590
 msgid "Display a search box for places:"
-msgstr ""
+msgstr "Mostrar un cuadro de búsqueda de lugares:"
 
-#: ../include/functions.php:560
+#: ../include/functions.php:592
 msgid "Includes an input box on the map for searching places"
-msgstr ""
+msgstr "Añade al mapa un campo para buscar lugares"
 
-#: ../include/functions.php:566
+#: ../include/functions.php:598
 msgid "Display route:"
 msgstr "Dibujar ruta:"
 
-#: ../include/functions.php:568
+#: ../include/functions.php:600
 msgid "Draws the route between the points in the same post"
 msgstr "Dibujar las rutas entre los  puntos en un mismo post"
 
-#: ../include/functions.php:569
+#: ../include/functions.php:601
 msgid ""
 "Connect the points with polylines, even if there is not a route between "
 "points"
 msgstr ""
+"Conecta los puntos con polilíneas aunque no exista una ruta entre ellos"
 
-#: ../include/functions.php:575
+#: ../include/functions.php:607
 msgid "Travel mode:"
 msgstr "Modo de viajar :"
 
-#: ../include/functions.php:584
+#: ../include/functions.php:616
 msgid "Include traffic layer:"
-msgstr ""
+msgstr "Incluir la capa de tráfico:"
 
-#: ../include/functions.php:586
+#: ../include/functions.php:618
 msgid "Displays a layer over the map for traffic"
-msgstr ""
+msgstr "Muestra una capa de tráfico sobre el mapa"
 
-#: ../include/functions.php:591
+#: ../include/functions.php:623
 msgid "Options"
 msgstr "Opciones"
 
-#: ../include/functions.php:594
+#: ../include/functions.php:626
 msgid "Display the street view control"
 msgstr "Mostrar el control de vista de la calle"
 
-#: ../include/functions.php:596
+#: ../include/functions.php:628
 msgid "Enable mouse wheel zoom"
 msgstr "Habilitar ratón con rueda de zoom"
 
-#: ../include/functions.php:598
-#, fuzzy
-#| msgid "Enable zoom/pan controls"
+#: ../include/functions.php:630
 msgid "Enable zoom controls"
-msgstr "Activar controles de zoom / pan"
+msgstr "Activar los controles de zoom"
 
-#: ../include/functions.php:600
-#, fuzzy
-#| msgid "Enable zoom/pan controls"
+#: ../include/functions.php:632
 msgid "Enable fullscreen control"
-msgstr "Activar controles de zoom / pan"
+msgstr "Activar el control de pantalla completa"
 
-#: ../include/functions.php:602
+#: ../include/functions.php:634
 msgid "Enable map type controls (Map, Satellite, or Hybrid)"
 msgstr "Activar los controles de tipo de mapa (Mapa , Satélite o híbridos )"
 
-#: ../include/functions.php:606
-#, fuzzy
-#| msgid "Enter the number of posts to display on the map"
+#: ../include/functions.php:638
 msgid "Enter the number of posts to display on the post/page map"
-msgstr "Entre el número de posts a visualizar en el mapa"
+msgstr ""
+"Indique cuántas entradas se mostrarán en el mapa de la entrada o página"
 
-#: ../include/functions.php:610
+#: ../include/functions.php:642
 msgid "Allow stylize the maps:"
 msgstr "Permitir estilizar los mapas :"
 
-#: ../include/functions.php:664
+#: ../include/functions.php:696
 msgid "Display the map's legend:"
 msgstr "Mostrar la leyenda del mapa:"
 
-#: ../include/functions.php:670
+#: ../include/functions.php:702
 msgid "Select the taxonomy to display on legend:"
 msgstr "Seleccione la taxonomía para mostrar en la leyenda :"
 
-#: ../include/functions.php:673
+#: ../include/functions.php:705
 msgid "Select a taxonomy"
 msgstr "Seleccionar una taxonomía"
 
-#: ../include/functions.php:678
+#: ../include/functions.php:710
 msgid "Enter a title for legend:"
 msgstr "Introduzca un título para la leyenda :"
 
-#: ../include/functions.php:684
+#: ../include/functions.php:716
 msgid "Enter a classname to be applied to the legend:"
 msgstr "Introduzca un nombre de clase que se aplicará a la leyenda :"
 
-#: ../include/functions.php:724 ../include/functions.php:1123
+#: ../include/functions.php:756 ../include/functions.php:1166
 msgid ""
 "For more information go to the <a href=\"http://wordpress.dwbooster.com/"
 "content-tools/codepeople-post-map\" target=\"_blank\">CodePeople Post Map</"
@@ -634,11 +617,11 @@ msgstr ""
 "wordpress.dwbooster.com/content - tools/codepeople post - map\" "
 "target=\"_blank\"> CodePeople Post Ubicación </a>"
 
-#: ../include/functions.php:727
+#: ../include/functions.php:759
 msgid "To insert a map in the post follow the steps below"
 msgstr "Para insertar un mapa en el post,  siga los siguientes pasos"
 
-#: ../include/functions.php:730
+#: ../include/functions.php:762
 msgid ""
 "Enter the point's information (the latitude and longitude are required, but "
 "are obtained pressing the \"verify\" button after type the address"
@@ -647,7 +630,7 @@ msgstr ""
 "son obtenidos pulsando el botón \"Verificar\", después de escribir la "
 "dirección)"
 
-#: ../include/functions.php:731
+#: ../include/functions.php:763
 msgid ""
 "Insert the shortcode in the post's content pressing the \"insert the map "
 "tag\" button"
@@ -655,31 +638,27 @@ msgstr ""
 "Inserte el shortcode en el contenido del post, presionando el botón "
 "\"inserte la etiqueta del mapa\""
 
-#: ../include/functions.php:732
-#, fuzzy
-#| msgid ""
-#| "If you want to use specific settings just for this map, press the \"Show/"
-#| "Hide Map's Options\" button, and modifies the settings for this map"
+#: ../include/functions.php:764
 msgid ""
 "If you want to use specific settings just for this map, tick the checkbox "
 "\"Use particular settings for this map\", and then, modify the map's "
 "attributes"
 msgstr ""
-"Si desea especificar una confguración para este mapa en particular, marque "
-"la opción \"Usar ajustes particulares para este mapa\""
+"Para usar una configuración específica para este mapa, marque la casilla "
+"«Usar ajustes particulares para este mapa» y modifique sus atributos."
 
-#: ../include/functions.php:733
+#: ../include/functions.php:765
 msgid ""
 "Don't forget to press the \"Update\" button for save the post and map data"
 msgstr ""
 "No olvide presionar el botón \"Actualizar\" para salvar los datos del post y "
 "del mapa"
 
-#: ../include/functions.php:737
+#: ../include/functions.php:769
 msgid "Map points"
 msgstr "Puntos de Ruta"
 
-#: ../include/functions.php:739
+#: ../include/functions.php:771
 msgid ""
 "Multiple points in the same Post/Page are available only in the <a "
 "href=\"http://wordpress.dwbooster.com/content-tools/codepeople-post-"
@@ -689,54 +668,35 @@ msgstr ""
 "wordpress.dwbooster.com/content - tools/codepeople post - map\" "
 "target=\"_blank\"> CodePeople Post Ubicación </a>."
 
-#: ../include/functions.php:743
+#: ../include/functions.php:775
 msgid "Map point description"
 msgstr "Mapa Descripción del punto"
 
-#: ../include/functions.php:746
+#: ../include/functions.php:778
 msgid "Location name:"
 msgstr "Nombre de la ubicación :"
 
-#: ../include/functions.php:752
+#: ../include/functions.php:784
 msgid "Location description:"
 msgstr "Descripción de la ubicación :"
 
-#: ../include/functions.php:761
-#, fuzzy
-#| msgid "Select an images to attach to the point: "
+#: ../include/functions.php:793
 msgid "Select an image to attach to the point: "
-msgstr "Seleccionar una imágenes para adjuntar al punto:"
+msgstr "Seleccione una imagen para asociarla al punto: "
 
-#: ../include/functions.php:776
+#: ../include/functions.php:808
 msgid "Address:"
 msgstr "Dirección:"
 
-#: ../include/functions.php:782
+#: ../include/functions.php:814
 msgid "Latitude:"
 msgstr "Latitud:"
 
-#: ../include/functions.php:788
+#: ../include/functions.php:820
 msgid "Longitude:"
 msgstr "Longitud :"
 
-#: ../include/functions.php:794
-msgid "Verify"
-msgstr "Verificar"
-
-#: ../include/functions.php:796
-msgid ""
-"Verify this latitude and longitude using Geocoding. This could overwrite the "
-"point address."
-msgstr ""
-"Verificar esta latitud y longitud usando geocodificación . Esto podría "
-"sobrescribir la dirección del punto ."
-
-#: ../include/functions.php:796
-msgid "Required: Press the button \"verify\" after complete the address."
-msgstr ""
-"Deseados: pulse el botón \" verifique \"después de completar la dirección."
-
-#: ../include/functions.php:819
+#: ../include/functions.php:851
 msgid ""
 "To insert this map in a post/page, press the <strong>\"insert the map tag\"</"
 "strong> button and save the post/page modifications."
@@ -745,19 +705,19 @@ msgstr ""
 "insertar el mapa de etiquetas \" </ strong> y guardar las modificaciones del "
 "post / página."
 
-#: ../include/functions.php:826
+#: ../include/functions.php:858
 msgid "Do you want display a <strong>shape</strong> on map?"
 msgstr "¿Quieres mostrar una <strong> forma </strong> en el mapa ?"
 
-#: ../include/functions.php:834
+#: ../include/functions.php:866
 msgid "If you want to display the map in page / post:"
 msgstr "Si usted quiere mostrar el mapa en la página / post:"
 
-#: ../include/functions.php:835
+#: ../include/functions.php:867
 msgid "Insert the map tag"
 msgstr "Inserte la etiqueta del mapa"
 
-#: ../include/functions.php:838
+#: ../include/functions.php:870
 msgid ""
 "<p>It is possible to use attributes in the shortcode, like: width, height, "
 "zoom and the other maps attributes:</p>\n"
@@ -776,24 +736,39 @@ msgid ""
 "</p>\n"
 "\t\t\t\t\t\t\t<p><strong>[codepeople-post-map tag=\"mytag\"]</strong></p>"
 msgstr ""
+"<p>Puede usar atributos en el código corto para definir la anchura, la "
+"altura, el nivel de zoom y otros ajustes del mapa:</p>\n"
+"\t\t\t\t\t\t\t<p><strong>[codepeople-post-map width=\"450\" height=\"500\"]</"
+"strong></p>\n"
+"\t\t\t\t\t\t\t<p>La versión premium del plugin admite el atributo especial "
+"«cat», que muestra todos los puntos de una categoría:</p>\n"
+"\t\t\t\t\t\t\t<p><strong>[codepeople-post-map cat=\"35\"]</strong><br/>El "
+"número 35 corresponde al ID de la categoría.</p>\n"
+"\t\t\t\t\t\t\t<p>Para mostrar todos los puntos del sitio web, use «-1» como "
+"ID de categoría:</p>\n"
+"\t\t\t\t\t\t\t<p><strong>[codepeople-post-map cat=\"-1\"]</strong></p>\n"
+"\t\t\t\t\t\t\t<p>El atributo especial «tag» permite mostrar todos los puntos "
+"de las entradas que tienen una etiqueta concreta. En este ejemplo, la "
+"etiqueta es «mytag»:</p>\n"
+"\t\t\t\t\t\t\t<p><strong>[codepeople-post-map tag=\"mytag\"]</strong></p>"
 
-#: ../include/functions.php:847
+#: ../include/functions.php:879
 msgid "[ + less information]"
-msgstr ""
+msgstr "[ − menos información]"
 
-#: ../include/functions.php:851
+#: ../include/functions.php:883
 msgid "To display the points that belong to any category"
 msgstr "Mostrar los puntos que pertenecen a una categoría"
 
-#: ../include/functions.php:853
+#: ../include/functions.php:885
 msgid "All points on website"
-msgstr ""
+msgstr "Todos los puntos del sitio"
 
-#: ../include/functions.php:1000
+#: ../include/functions.php:1043
 msgid "Settings Updated"
 msgstr "Configuración de Actualización"
 
-#: ../include/functions.php:1013
+#: ../include/functions.php:1056
 msgid ""
 "Generate points dynamically from geolocation information included on images, "
 "when images are uploaded to WordPress:"
@@ -801,7 +776,7 @@ msgstr ""
 "Generar puntos de forma dinámica a partir de información de geolocalización "
 "incluida en las imágenes, cuando las imágenes se cargan en WordPress:"
 
-#: ../include/functions.php:1016
+#: ../include/functions.php:1059
 msgid ""
 "The geolocation information is added to the images from your mobiles or "
 "cameras, if they have associated GPS devices"
@@ -809,36 +784,41 @@ msgstr ""
 "La información de geolocalización se añade a las imágenes desde sus "
 "teléfonos móviles o cámaras, si han asociado dispositivos GPS"
 
-#: ../include/functions.php:1018
+#: ../include/functions.php:1061
 msgid "Process All Previous Images"
-msgstr ""
+msgstr "Procesar todas las imágenes anteriores"
 
-#: ../include/functions.php:1019
+#: ../include/functions.php:1062
 msgid ""
 "Process all images in the library, and generates new points in the parents "
 "pages, with the geocode information in the images metadata. A post/page is "
 "the parent of an image, if the image was uploaded to the library from the "
 "post/page."
 msgstr ""
+"Procesa todas las imágenes de la biblioteca y crea puntos en las entradas o "
+"páginas a las que pertenecen, usando los datos de geolocalización de sus "
+"metadatos. Una imagen pertenece a una entrada o página si se subió a la "
+"biblioteca desde ella."
 
-#: ../include/functions.php:1020 ../include/functions.php:1030
+#: ../include/functions.php:1063 ../include/functions.php:1073
 msgid "The free version of CodePeople Post Map allows only one map by webpage."
 msgstr ""
+"La versión gratuita de CodePeople Post Map permite un solo mapa por página."
 
-#: ../include/functions.php:1020 ../include/functions.php:1030
-#: ../include/functions.php:1037 ../include/functions.php:1043
-#: ../include/functions.php:1049 ../include/functions.php:1067
+#: ../include/functions.php:1063 ../include/functions.php:1073
+#: ../include/functions.php:1080 ../include/functions.php:1086
+#: ../include/functions.php:1092 ../include/functions.php:1110
 msgid "Click Here"
-msgstr ""
+msgstr "Haga clic aquí"
 
-#: ../include/functions.php:1025
+#: ../include/functions.php:1068
 msgid ""
 "Generate points dynamically from geolocation information included on posts:"
 msgstr ""
 "Generar puntos de forma dinámica a partir de información de geolocalización "
 "incluida en los mensajes :"
 
-#: ../include/functions.php:1028
+#: ../include/functions.php:1071
 msgid ""
 "The geolocation information is added to the post from WordPress app in your "
 "mobile"
@@ -846,84 +826,222 @@ msgstr ""
 "La información de geolocalización se añade al post de WordPress aplicación "
 "en tu móvil"
 
-#: ../include/functions.php:1035
+#: ../include/functions.php:1078
 msgid "Use points information in search results:"
 msgstr "Utilizar la información puntos en los resultados de búsqueda :"
 
-#: ../include/functions.php:1037
+#: ../include/functions.php:1080
 msgid ""
 "The search in the maps data is available only in commercial version of "
 "plugin."
 msgstr ""
+"La búsqueda en los datos del mapa solo está disponible en la versión "
+"comercial del plugin."
 
-#: ../include/functions.php:1041
+#: ../include/functions.php:1084
 msgid "Highlight post when mouse move over related point on map:"
 msgstr ""
 "Post Resaltar cuando mueva el ratón sobre el punto relacionado en el mapa :"
 
-#: ../include/functions.php:1043
+#: ../include/functions.php:1086
 msgid "The post highlight is available only in commercial version of plugin."
 msgstr ""
+"El resaltado de entradas solo está disponible en la versión comercial del "
+"plugin."
 
-#: ../include/functions.php:1047
+#: ../include/functions.php:1090
 msgid "Highlight class:"
 msgstr "Clase Highlight :"
 
-#: ../include/functions.php:1049
+#: ../include/functions.php:1092
 msgid "The highlight class is available only in commercial version of plugin."
 msgstr ""
+"La clase CSS de resaltado solo está disponible en la versión comercial del "
+"plugin."
 
-#: ../include/functions.php:1053
+#: ../include/functions.php:1096
 msgid "Allow to associate a map to the post types:"
 msgstr "Permitir a asociar el mapa de los tipos de posts:"
 
-#: ../include/functions.php:1057
+#: ../include/functions.php:1100
 msgid "Posts and Pages are selected by default"
 msgstr "Mensajes y páginas se seleccionan de forma predeterminada"
 
-#: ../include/functions.php:1067
+#: ../include/functions.php:1110
 msgid ""
 "Associate the maps to custom post types is available only in commercial "
 "version of plugin."
 msgstr ""
+"La asociación de mapas a tipos de contenido personalizados solo está "
+"disponible en la versión comercial del plugin."
 
-#: ../include/functions.php:1077
+#: ../include/functions.php:1120
 msgid "Draws Routes"
-msgstr ""
+msgstr "Dibuja rutas"
 
-#: ../include/functions.php:1083
-#, fuzzy
-#| msgid "Allow to associate a map to the post types:"
+#: ../include/functions.php:1126
 msgid "Associate maps to custom post types"
-msgstr "Permitir a asociar el mapa de los tipos de posts:"
+msgstr "Asociar mapas a tipos de contenido personalizados"
 
-#: ../include/functions.php:1089
+#: ../include/functions.php:1132
 msgid "Display a map for each post in pages with multiple posts"
 msgstr ""
+"Mostrar un mapa por entrada en las páginas que contienen varias entradas"
 
-#: ../include/functions.php:1097
+#: ../include/functions.php:1140
 msgid "WPML Related Section"
-msgstr ""
+msgstr "Ajustes de WPML"
 
-#: ../include/functions.php:1107
+#: ../include/functions.php:1150
 msgid "Troubleshoot Section"
-msgstr ""
+msgstr "Solución de problemas"
 
-#: ../include/functions.php:1112
+#: ../include/functions.php:1155
 msgid "Load required resources (javascript files) in footer"
-msgstr ""
+msgstr "Cargar los archivos JavaScript necesarios en el pie de página"
 
-#: ../include/functions.php:1124
+#: ../include/functions.php:1167
 msgid "Update Settings"
 msgstr "Configuración de la actualización"
 
-#: ../include/functions.php:1628
+#: ../include/functions.php:1696
 msgid "Help"
-msgstr ""
+msgstr "Ayuda"
 
-#: ../include/functions.php:1630
+#: ../include/functions.php:1698
 msgid "Request custom changes"
 msgstr "Solicitar cambios de encargo"
+
+#~ msgid ""
+#~ "Map styling has changed in the latest Google Maps APIs. You must now do "
+#~ "this through the Google Cloud Console."
+#~ msgstr ""
+#~ "La configuración de estilos de mapa ha cambiado en las últimas versiones "
+#~ "de las API de Google Maps. Ahora debe configurarlos desde la consola de "
+#~ "Google Cloud."
+
+#~ msgid ""
+#~ "Creating custom Google Maps styles and associating them with Map IDs "
+#~ "allows you to tailor your maps to your website's aesthetic and "
+#~ "functionality. Here's a step-by-step guide:"
+#~ msgstr ""
+#~ "Crear estilos personalizados en Google Maps y asociarlos a ID de mapa le "
+#~ "permite adaptar los mapas al diseño y a las funciones de su sitio web. "
+#~ "Estos son los pasos:"
+
+#~ msgid "Create a Map ID:"
+#~ msgstr "Crear un ID de mapa:"
+
+#~ msgid "Access the "
+#~ msgstr "Acceda a "
+
+#~ msgid "Navigate to"
+#~ msgstr "Vaya a"
+
+#~ msgid "within the Google Maps Platform."
+#~ msgstr "en Google Maps Platform."
+
+#~ msgid "Click"
+#~ msgstr "Haga clic en"
+
+#~ msgid "and create."
+#~ msgstr "y confirme la creación."
+
+#~ msgid "provide a name, select the map type"
+#~ msgstr "indique un nombre y seleccione el tipo de mapa"
+
+#~ msgid "Note your generated Map ID."
+#~ msgstr "Anote el ID de mapa generado."
+
+#~ msgid "Create a Map Style:"
+#~ msgstr "Crear un estilo de mapa:"
+
+#~ msgid "Go to"
+#~ msgstr "Vaya a"
+
+#~ msgid "in the Google Maps Platform."
+#~ msgstr "en Google Maps Platform."
+
+#~ msgid "Customize visually or using JSON:"
+#~ msgstr "Personalizar con el editor visual o mediante JSON:"
+
+#~ msgid "Use the editor tools to modify features and colors."
+#~ msgstr ""
+#~ "Use las herramientas del editor para modificar los elementos y los "
+#~ "colores."
+
+#~ msgid "Visual Customization:"
+#~ msgstr "Personalización visual:"
+
+#~ msgid "JSON Customization:"
+#~ msgstr "Personalización mediante JSON:"
+
+#~ msgid "Paste your JSON styling code into the editor."
+#~ msgstr "Pegue el código JSON del estilo en el editor."
+
+#~ msgid "Refine in the visual editor after importing JSON, if desired."
+#~ msgstr ""
+#~ "Si lo desea, ajuste el estilo en el editor visual después de importar el "
+#~ "JSON."
+
+#~ msgid "Name and publish your style."
+#~ msgstr "Asigne un nombre a su estilo y publíquelo."
+
+#~ msgid "Associate the Map Style with the Map ID (via Map Management):"
+#~ msgstr "Asociar el estilo de mapa al ID del mapa (desde «Map Management»):"
+
+#~ msgid "Select the Map ID from the list by clicking its name."
+#~ msgstr "Seleccione el ID de mapa en la lista haciendo clic en su nombre."
+
+#~ msgid "In the Map ID details, locate the"
+#~ msgstr "En los detalles del ID del mapa, localice la sección"
+
+#~ msgid "or"
+#~ msgstr "o"
+
+#~ msgid "section and click"
+#~ msgstr "y haga clic en"
+
+#~ msgid "Choose your desired map style from the dropdown or list."
+#~ msgstr ""
+#~ "Seleccione el estilo de mapa que quiera usar en el menú desplegable o en "
+#~ "la lista."
+
+#~ msgid "Save the changes."
+#~ msgstr "Guarde los cambios."
+
+#~ msgid "Using it in your website:"
+#~ msgstr "Usar el ID de mapa en su sitio web:"
+
+#~ msgid "Pass the"
+#~ msgstr "Indique el"
+
+#~ msgid "through the map shortcode:"
+#~ msgstr "en el código corto del mapa:"
+
+#~ msgid "Verify"
+#~ msgstr "Verificar"
+
+#~ msgid "Required: Press the button \"verify\" after complete the address."
+#~ msgstr "Pulse «Verificar» después de completar la dirección."
+
+#~ msgid ""
+#~ "Verify this latitude and longitude using Geocoding. This could overwrite "
+#~ "the point address."
+#~ msgstr ""
+#~ "Verifique estas coordenadas mediante geocodificación. Esto puede "
+#~ "sustituir la dirección del punto."
+
+#~ msgid "You do not have sufficient permissions to access this page."
+#~ msgstr "No tiene permisos suficientes para acceder a esta página."
+
+#~ msgid "Load all points, no matter the website language"
+#~ msgstr "Cargar todos los puntos independientemente del idioma del sitio web"
+
+#~ msgid "Load only the points in posts/pages in the active website language"
+#~ msgstr ""
+#~ "Cargar solo los puntos de las entradas y páginas en el idioma activo del "
+#~ "sitio web"
 
 #~ msgid ""
 #~ "If you want change the maps' styles, be sure to know how to create a JSON "

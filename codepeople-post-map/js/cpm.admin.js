@@ -148,11 +148,11 @@
 								mapTypeId: google.maps.MapTypeId['ROADMAP'],
 
 								// Show / Hide controls
-								panControl: true,
+
 								scaleControl: true,
 								zoomControl: true,
 								mapTypeControl: true,
-								scrollWheel: true,
+
 
 								mapId: 'cpm_main_map'
 						}),
@@ -160,17 +160,25 @@
 							  position: p,
 							  map: m,
 							  content: icon_img,
-							  draggable: true
+							  gmpDraggable: true, gmpClickable: true
 						 });
 
-			google.maps.event.addListener(m, "click", function(e){
-				var latLng = e.latLng;
-				mk.setPosition(latLng);
+			function updateCoordinates( position )
+			{
+				if( !position ) return;
+				const point = new google.maps.LatLng( position );
+				f.find('#cpm_point_latitude').val( point.lat() );
+				f.find('#cpm_point_longitude').val( point.lng() );
+			}
+
+			m.addListener( 'click', function( event ){
+				if( !event.latLng ) return;
+				mk.position = event.latLng;
+				updateCoordinates( mk.position );
 			});
 
-			google.maps.event.addListener(mk, 'position_changed', function(){
-				f.find('#cpm_point_latitude').val(mk.getPosition().lat());
-				f.find('#cpm_point_longitude').val(mk.getPosition().lng());
+			mk.addEventListener( 'gmp-dragend', function(){
+				updateCoordinates( mk.position );
 			});
 	};
 
